@@ -1,0 +1,125 @@
+{
+  "species_code": "cangoo",
+  "locale": "de",
+  "scraped_at": "2025-10-23 13:28:39",
+  "data_sources": [
+    "taxonomy_api",
+    "web_scraping",
+    "ebird_api"
+  ],
+  "taxonomy": {
+    "sciName": "Branta canadensis",
+    "comName": "カナダガン",
+    "speciesCode": "cangoo",
+    "category": "species",
+    "taxonOrder": 330.0,
+    "bandingCodes": [
+      "CANG"
+    ],
+    "comNameCodes": [
+      "CAGO"
+    ],
+    "sciNameCodes": [
+      "BRCA"
+    ],
+    "order": "Anseriformes",
+    "familyCode": "anatid1",
+    "familyComName": "Ducks, Geese, and Waterfowl",
+    "familySciName": "Anatidae"
+  },
+  "web_data": {
+    "url": "https://ebird.org/species/cangoo",
+    "first_name": "Canada Goose",
+    "second_name": "Branta canadensis",
+    "full_name": "Canada Goose Branta canadensis",
+    "conservation_status": "",
+    "description": "A large brown goose with a black neck and white chinstrap. Overall size, bill size, and brown coloration variable across subspecies. Occurs in any open or wetland habitat, from city parks and golf courses to pristine marshes and Arctic tundra. Typically in flocks or family groups. Often seen in mixed flocks with Cackling Goose, especially in central and western North America. Canada Goose is almost always larger, longer-necked, and longer-billed than Cackling, although beware there is some overlap between the smallest Canada and largest Cackling. Abundant and widespread throughout the U.S. and Canada; rare in Mexico. Introduced and widely established in Europe. Listen for loud honking calls, especially as flocks migrate overhead in the classic V formation.",
+    "images": [
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953191/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953141/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953111/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953101/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953171/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953131/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953181/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953151/2400"
+    ],
+    "meta_data": {
+      "copyright": "eBird",
+      "google-site-verification": "n0g7prGKS_AZmHydt6Zth7YhqVWWBvI_XorEpuQEAao",
+      "viewport": "width=device-width",
+      "description": "A large brown goose with a black neck and white chinstrap. Overall size, bill size, and brown coloration variable across subspecies. Occurs in any open or wetland habitat, from city parks and golf courses to pristine marshes and Arctic tundra. Typically in flocks or family groups. Often seen in mixed flocks with Cackling Goose, especially in central and western North America. Canada Goose is almost always larger, longer-necked, and longer-billed than Cackling, although beware there is some overlap between the smallest Canada and largest Cackling. Abundant and widespread throughout the U.S. and Canada; rare in Mexico. Introduced and widely established in Europe. Listen for loud honking calls, especially as flocks migrate overhead in the classic V formation.",
+      "og:url": "https://ebird.org/species/cangoo",
+      "og:title": "Canada Goose - eBird",
+      "og:description": "A large brown goose with a black neck and white chinstrap. Overall size, bill size, and brown coloration variable across subspecies. Occurs in any open or wetland habitat, from city parks and golf courses to pristine marshes and Arctic tundra. Typically in flocks or family groups. Often seen in mixed flocks with Cackling Goose, especially in central and western North America. Canada Goose is almost always larger, longer-necked, and longer-billed than Cackling, although beware there is some overlap between the smallest Canada and largest Cackling. Abundant and widespread throughout the U.S. and Canada; rare in Mexico. Introduced and widely established in Europe. Listen for loud honking calls, especially as flocks migrate overhead in the classic V formation.",
+      "og:image": "https://cdn.download.ams.birds.cornell.edu/api/v2/asset/59953191/900",
+      "og:image:alt": "Canada Goose - Max McCarthy",
+      "twitter:card": "summary_large_image",
+      "twitter:site": "@Team_eBird"
+    },
+    "json_data": {}
+  },
+  "api_data": {
+    "recent_observations": [
+      {
+        "speciesCode": "cangoo",
+        "comName": "Canada Goose",
+        "sciName": "Branta canadensis",
+        "locId": "L54268848",
+        "locName": "33号 水上公园北路, 天津市, 天津市, CN (39.09, 117.167)",
+        "obsDt": "2025-10-20 16:10",
+        "howMany": 19,
+        "lat": 39.0901527,
+        "lng": 117.1665726,
+        "obsValid": true,
+        "obsReviewed": true,
+        "locationPrivate": true,
+        "subId": "S280443915",
+        "exoticCategory": "X"
+      },
+      {
+        "speciesCode": "cangoo",
+        "comName": "Canada Goose",
+        "sciName": "Branta canadensis",
+        "locId": "L54268769",
+        "locName": ", 天津市, 天津市, CN (39.087, 117.163)",
+        "obsDt": "2025-10-20 16:03",
+        "howMany": 3,
+        "lat": 39.0872879,
+        "lng": 117.1628647,
+        "obsValid": true,
+        "obsReviewed": true,
+        "locationPrivate": true,
+        "subId": "S280443503",
+        "exoticCategory": "X"
+      }
+    ],
+    "in_region": true
+  },
+  "summary": {
+    "scientific_name": "Branta canadensis",
+    "common_name": "カナダガン",
+    "family": "Ducks, Geese, and Waterfowl",
+    "order": "Anseriformes",
+    "species_code": "cangoo",
+    "url": "https://ebird.org/species/cangoo",
+    "first_name": "Canada Goose",
+    "second_name": "Branta canadensis",
+    "full_name": "Canada Goose Branta canadensis",
+    "description": "A large brown goose with a black neck and white chinstrap. Overall size, bill size, and brown coloration variable across subspecies. Occurs in any open or wetland habitat, from city parks and golf courses to pristine marshes and Arctic tundra. Typically in flocks or family groups. Often seen in mixed flocks with Cackling Goose, especially in central and western North America. Canada Goose is almost always larger, longer-necked, and longer-billed than Cackling, although beware there is some overlap between the smallest Canada and largest Cackling. Abundant and widespread throughout the U.S. and Canada; rare in Mexico. Introduced and widely established in Europe. Listen for loud honking calls, especially as flocks migrate overhead in the classic V formation.",
+    "conservation_status": "",
+    "images": [
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953191/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953141/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953111/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953101/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953171/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953131/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953181/2400",
+      "https://cdn.download.ams.birds.cornell.edu/api/v1/asset/59953151/2400"
+    ],
+    "recent_observations_count": 2,
+    "found_in_region": true,
+    "scraped_at": "2025-10-23 13:28:39"
+  }
+}
